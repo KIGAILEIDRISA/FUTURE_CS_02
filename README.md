@@ -39,7 +39,6 @@ The main objectives of this project are to:
 * Provide practical recommendations for users and organisations.
 * Improve phishing awareness and safe email-handling practices.
 
----
 
 ##  Email Samples Analysed
 
@@ -53,7 +52,6 @@ The main objectives of this project are to:
 
 The four malicious samples demonstrated different phishing and social-engineering techniques, while E-05 was used as a legitimate control sample for comparison.
 
----
 
 ##  Methodology
 
@@ -67,7 +65,6 @@ Each email was analysed using the same seven-step process:
 6. **Classify risk** – Calculate the weighted score.
 7. **Document findings** – Provide an explanation and recommended response.
 
----
 
 ##  Risk Scoring Model
 
@@ -100,7 +97,6 @@ Technical indicators are given higher weights where they provide stronger eviden
 
 Emails requesting credentials, OTPs or payment changes are subject to additional classification rules.
 
----
 
 ##  Email Authentication Analysis
 
@@ -118,7 +114,6 @@ Emails requesting credentials, OTPs or payment changes are subject to additional
 
 A key lesson from the analysis is that **an SPF or DKIM pass alone does not guarantee that an email is legitimate**. Authentication must be considered together with the domain being impersonated and the wider context.
 
----
 
 ##  Key Findings
 
@@ -195,7 +190,6 @@ Before clicking, paying, logging in or sharing information:
 * Do not trust display names or logos alone.
 * Do not act simply because an email creates urgency.
 
----
 
 ##  Organisational Security Recommendations
 
@@ -254,7 +248,6 @@ Through this project, practical experience was gained in:
 * Security awareness
 * Incident-response recommendations
 
----
 
 ##  Author
 
@@ -264,7 +257,6 @@ Through this project, practical experience was gained in:
 
 **Project:** Phishing Detection & Awareness
 
----
 
 ##  Disclaimer
 
@@ -272,7 +264,6 @@ This repository is intended strictly for **educational, research and defensive c
 
 No systems were compromised, no phishing infrastructure was operated or visited, and malicious URLs are intentionally defanged to prevent accidental access. Personal information has been redacted.
 
----
 
 ##  Conclusion
 
